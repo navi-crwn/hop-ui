@@ -4,7 +4,9 @@ All notable changes to `hop/ui` are listed here. The format follows [Keep a Chan
 
 ## [Unreleased]
 
-Proposed as 0.5.1. Backwards compatible: nothing changes unless an app sets the new option.
+## [0.5.1] - 2026-12-27
+
+Backwards compatible: nothing changes unless an app sets the new option.
 
 ### Added
 
