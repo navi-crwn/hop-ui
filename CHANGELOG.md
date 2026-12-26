@@ -4,7 +4,9 @@ All notable changes to `hop/ui` are listed here. The format follows [Keep a Chan
 
 ## [Unreleased]
 
-Proposed as 0.5.0. Every change keeps working in an app that does not use the new parts: no prop was removed and nothing has to change in an app before it upgrades.
+## [0.5.0] - 2026-12-27
+
+Every change keeps working in an app that does not use the new parts: no prop was removed and nothing has to change in an app before it upgrades.
 
 ### Added
 
