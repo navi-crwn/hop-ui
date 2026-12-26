@@ -110,7 +110,7 @@
                 @if ($back)
                     <button type="button" class="hop-err-back" data-hop-back data-fallback="{{ $homeUrl }}"><span aria-hidden="true">&larr;</span> {{ __('Back') }}</button>
                 @endif
-                <a class="hop-err-home" href="{{ $homeUrl }}">{{ $homeLabel }}</a>
+                <a href="{{ $homeUrl }}" class="hop-err-home">{{ $homeLabel }}</a>
             </div>
         </div>
     </main>
