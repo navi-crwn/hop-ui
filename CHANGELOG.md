@@ -4,6 +4,16 @@ All notable changes to `hop/ui` are listed here. The format follows [Keep a Chan
 
 ## [Unreleased]
 
+Proposed as 0.5.1. Backwards compatible: nothing changes unless an app sets the new option.
+
+### Added
+
+- `hop-ui.assets.local_base`: when set (for example `/hop-assets/`), every asset URL under `https://hel.ink/hop-assets/` in the manifest points to that base instead, so a self-hosted hub serves the fonts, floating tiles and app marks from its own `/hop-assets/` and its pages make no request to hel.ink. The integrity hashes stay the same. `Assets::localize()` and `Assets::origin()` are public for apps that build their own tags.
+
+### Changed
+
+- `<x-hop::fonts />` sends its preconnect hint to the host the font stylesheet really comes from, and none when it is served from the same host.
+
 ## [0.5.0] - 2026-12-27
 
 Every change keeps working in an app that does not use the new parts: no prop was removed and nothing has to change in an app before it upgrades.
