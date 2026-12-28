@@ -35,7 +35,7 @@ Le paquet n'est pas sur Packagist. Ajoutez le dépôt au `composer.json` de l'ap
     }
 ],
 "require": {
-    "hop/ui": "^0.2.1"
+    "hop/ui": "^0.5.1"
 }
 ```
 
@@ -44,8 +44,6 @@ Puis lancez :
 ```bash
 composer update hop/ui
 ```
-
-Le dernier tag, `v0.2.1`, ne contient pas tout ce qui est décrit ici. `family-nav`, `account-menu`, `app-switcher`, `language-switcher`, `footer` et la liste `Locales` ont été ajoutés après lui. Jusqu'au prochain tag, demandez `dev-main` (les applications épinglent un commit de `main`).
 
 `Hop\Ui\UiServiceProvider` est découvert automatiquement. Il enregistre les vues sous l'espace de noms `hop::` et rend les composants disponibles sous la forme `<x-hop::name />`. Pour remplacer les vues, publiez-les :
 
@@ -150,7 +148,7 @@ Voir [CHANGELOG.md](CHANGELOG.md).
 
 ## Auto-hébergement
 
-Vous n'installez pas ce paquet à la main pour faire tourner HOP. LinkHop et BioHop référencent ce dépôt public dans leur `composer.json` (épinglé sur un commit de `main`), donc `composer install` le récupère sans jeton, et le hub ([HEL.ink](https://github.com/navi-crwn/HEL.ink)) en contient une copie dans `packages/ui`. Sur votre propre domaine, gardez deux points en tête : les polices, les tuiles flottantes et les marques des applications se chargent toujours depuis `https://hel.ink/hop-assets/` (autorisez cet hôte dans votre Content Security Policy ; sans cela, les pages se rabattent sur les polices système et n'affichent aucune tuile), et la liste de la famille vient du manifeste de hel.ink, sauf si vous définissez `hop-ui.assets.url` ou désactivez la lecture distante avec `hop-ui.assets.remote` pour utiliser la copie fournie. Le guide de la famille couvre le reste : [docs/self-hosting.md](https://github.com/navi-crwn/HEL.ink/blob/main/docs/self-hosting.md).
+Vous n'installez pas ce paquet à la main pour faire tourner HOP. LinkHop et BioHop référencent ce dépôt public dans leur `composer.json` (par tag de version), donc `composer install` le récupère sans jeton, et le hub ([HEL.ink](https://github.com/navi-crwn/HEL.ink)) en contient une copie dans `packages/ui`. Sur votre propre domaine, gardez deux points en tête : les polices, les tuiles flottantes et les marques des applications se chargent toujours depuis `https://hel.ink/hop-assets/` (autorisez cet hôte dans votre Content Security Policy ; sans cela, les pages se rabattent sur les polices système et n'affichent aucune tuile), et la liste de la famille vient du manifeste de hel.ink, sauf si vous définissez `hop-ui.assets.url` ou désactivez la lecture distante avec `hop-ui.assets.remote` pour utiliser la copie fournie. Le guide de la famille couvre le reste : [docs/self-hosting.md](https://github.com/navi-crwn/HEL.ink/blob/main/docs/self-hosting.md).
 
 ## Famille HOP
 

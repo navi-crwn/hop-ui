@@ -4,6 +4,18 @@ All notable changes to `hop/ui` are listed here. The format follows [Keep a Chan
 
 ## [Unreleased]
 
+## [0.5.2] - 2026-12-28
+
+Backwards compatible. Update for people who use the keyboard or read small text with difficulty.
+
+### Changed
+
+- Keyboard focus in the switchers, the danger dialog, the Save button and the error page uses the colour in `--hop-focus` when the app sets one. Without it, the line is darker in light mode and lighter in dark mode: at least 5 : 1 against the page.
+- Stronger grey for the small text in the footer, the language menu and the note beside the Save button, and a stronger colour for the code on the error page and for "Sign out" under the pointer. All of them are above 4.5 : 1 now.
+- The column titles in the footer are `h2`, so the headings of a page no longer skip a level. The look is the same.
+- The name of the language button holds the letters it shows ("Language: EN"), so voice control finds it.
+- README (and its 8 translations): install version 0.5.1. The text still told you to use `dev-main`.
+
 ## [0.5.1] - 2026-12-27
 
 Backwards compatible: nothing changes unless an app sets the new option.

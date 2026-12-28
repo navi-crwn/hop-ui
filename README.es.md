@@ -35,7 +35,7 @@ El paquete no está en Packagist. Añade el repositorio al `composer.json` de la
     }
 ],
 "require": {
-    "hop/ui": "^0.2.1"
+    "hop/ui": "^0.5.1"
 }
 ```
 
@@ -44,8 +44,6 @@ Después ejecuta:
 ```bash
 composer update hop/ui
 ```
-
-La última etiqueta, `v0.2.1`, no contiene todo lo que se describe aquí. `family-nav`, `account-menu`, `app-switcher`, `language-switcher`, `footer` y la lista `Locales` se añadieron después. Hasta la próxima etiqueta, requiere `dev-main` (las apps fijan un commit de `main`).
 
 `Hop\Ui\UiServiceProvider` se descubre automáticamente. Registra las vistas en el espacio de nombres `hop::` y pone los componentes a disposición como `<x-hop::name />`. Para sobrescribir las vistas, publícalas:
 
@@ -150,7 +148,7 @@ Consulta [CHANGELOG.md](CHANGELOG.md).
 
 ## Autoalojamiento
 
-No necesitas instalar este paquete a mano para ejecutar HOP. LinkHop y BioHop incluyen este repositorio público en su `composer.json` (fijado a un commit de `main`), así que `composer install` lo descarga sin token, y el hub ([HEL.ink](https://github.com/navi-crwn/HEL.ink)) lleva una copia en `packages/ui`. En tu propio dominio, ten en cuenta dos cosas: las fuentes, los mosaicos flotantes y las marcas de las apps se siguen cargando desde `https://hel.ink/hop-assets/` (permite ese host en tu Content Security Policy; sin él, las páginas usan las fuentes del sistema y no muestran mosaicos), y la lista de la familia viene del manifiesto de hel.ink, salvo que definas `hop-ui.assets.url` o desactives la lectura remota con `hop-ui.assets.remote` para usar la copia incluida. La guía de la familia cubre el resto: [docs/self-hosting.md](https://github.com/navi-crwn/HEL.ink/blob/main/docs/self-hosting.md).
+No necesitas instalar este paquete a mano para ejecutar HOP. LinkHop y BioHop incluyen este repositorio público en su `composer.json` (por etiqueta de versión), así que `composer install` lo descarga sin token, y el hub ([HEL.ink](https://github.com/navi-crwn/HEL.ink)) lleva una copia en `packages/ui`. En tu propio dominio, ten en cuenta dos cosas: las fuentes, los mosaicos flotantes y las marcas de las apps se siguen cargando desde `https://hel.ink/hop-assets/` (permite ese host en tu Content Security Policy; sin él, las páginas usan las fuentes del sistema y no muestran mosaicos), y la lista de la familia viene del manifiesto de hel.ink, salvo que definas `hop-ui.assets.url` o desactives la lectura remota con `hop-ui.assets.remote` para usar la copia incluida. La guía de la familia cubre el resto: [docs/self-hosting.md](https://github.com/navi-crwn/HEL.ink/blob/main/docs/self-hosting.md).
 
 ## Familia HOP
 

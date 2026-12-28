@@ -35,7 +35,7 @@ Paket ini tidak ada di Packagist. Tambahkan repositorinya ke `composer.json` apl
     }
 ],
 "require": {
-    "hop/ui": "^0.2.1"
+    "hop/ui": "^0.5.1"
 }
 ```
 
@@ -44,8 +44,6 @@ Lalu jalankan:
 ```bash
 composer update hop/ui
 ```
-
-Tag terbaru, `v0.2.1`, belum berisi semua yang dijelaskan di sini. `family-nav`, `account-menu`, `app-switcher`, `language-switcher`, `footer`, dan daftar `Locales` ditambahkan setelahnya. Sampai tag berikutnya, gunakan `dev-main` di require (aplikasi-aplikasi mengunci satu commit dari `main`).
 
 `Hop\Ui\UiServiceProvider` ditemukan secara otomatis. Kelas ini mendaftarkan view di bawah namespace `hop::` dan menyediakan komponen sebagai `<x-hop::name />`. Untuk menimpa view, publikasikan view tersebut:
 
@@ -150,7 +148,7 @@ Lihat [CHANGELOG.md](CHANGELOG.md).
 
 ## Hosting sendiri
 
-Anda tidak perlu memasang paket ini secara manual untuk menjalankan HOP. LinkHop dan BioHop mencantumkan repositori publik ini di `composer.json` masing-masing (dikunci ke satu commit dari `main`), jadi `composer install` mengambilnya tanpa token, dan hub ([HEL.ink](https://github.com/navi-crwn/HEL.ink)) membawa salinannya di `packages/ui`. Di domain Anda sendiri, perhatikan dua hal: font, ubin melayang, dan tanda aplikasi tetap dimuat dari `https://hel.ink/hop-assets/` (izinkan host itu di Content Security Policy Anda; tanpa itu halaman kembali ke font sistem dan tidak menampilkan ubin), dan daftar keluarga diambil dari manifes hel.ink kecuali Anda mengatur `hop-ui.assets.url`, atau mematikan pembacaan jarak jauh dengan `hop-ui.assets.remote` untuk memakai salinan bawaan. Panduan keluarga membahas sisanya: [docs/self-hosting.md](https://github.com/navi-crwn/HEL.ink/blob/main/docs/self-hosting.md).
+Anda tidak perlu memasang paket ini secara manual untuk menjalankan HOP. LinkHop dan BioHop mencantumkan repositori publik ini di `composer.json` masing-masing (lewat tag versi), jadi `composer install` mengambilnya tanpa token, dan hub ([HEL.ink](https://github.com/navi-crwn/HEL.ink)) membawa salinannya di `packages/ui`. Di domain Anda sendiri, perhatikan dua hal: font, ubin melayang, dan tanda aplikasi tetap dimuat dari `https://hel.ink/hop-assets/` (izinkan host itu di Content Security Policy Anda; tanpa itu halaman kembali ke font sistem dan tidak menampilkan ubin), dan daftar keluarga diambil dari manifes hel.ink kecuali Anda mengatur `hop-ui.assets.url`, atau mematikan pembacaan jarak jauh dengan `hop-ui.assets.remote` untuk memakai salinan bawaan. Panduan keluarga membahas sisanya: [docs/self-hosting.md](https://github.com/navi-crwn/HEL.ink/blob/main/docs/self-hosting.md).
 
 ## Keluarga HOP
 
