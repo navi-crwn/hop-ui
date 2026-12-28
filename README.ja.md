@@ -35,7 +35,7 @@ BioHop のダッシュボードとホームページで撮影したものです�
     }
 ],
 "require": {
-    "hop/ui": "^0.2.1"
+    "hop/ui": "^0.5.1"
 }
 ```
 
@@ -44,8 +44,6 @@ BioHop のダッシュボードとホームページで撮影したものです�
 ```bash
 composer update hop/ui
 ```
-
-最新のタグ `v0.2.1` には、ここで説明している内容がすべて含まれているわけではありません。`family-nav`、`account-menu`、`app-switcher`、`language-switcher`、`footer` と `Locales` リストはその後に追加されました。次のタグが出るまでは `dev-main` を require してください（各アプリは `main` の特定のコミットに固定しています）。
 
 `Hop\Ui\UiServiceProvider` は自動で検出されます。ビューを `hop::` 名前空間に登録し、コンポーネントを `<x-hop::name />` として使えるようにします。ビューを上書きするには、ビューを公開します。
 
@@ -150,7 +148,7 @@ return [
 
 ## セルフホスティング
 
-HOP を動かすために、このパッケージを手動でインストールする必要はありません。LinkHop と BioHop はこの公開リポジトリを `composer.json` に記載しているため（`main` の特定のコミットに固定）、`composer install` がトークンなしで取得します。ハブ（[HEL.ink](https://github.com/navi-crwn/HEL.ink)）は `packages/ui` にコピーを持っています。独自ドメインでは 2 点に注意してください。フォント、フローティングタイル、アプリのマークは引き続き `https://hel.ink/hop-assets/` から読み込まれます（Content Security Policy でそのホストを許可してください。許可しないと、ページはシステムフォントで表示され、タイルは出ません）。また、ファミリーのリストは hel.ink のマニフェストから取得されます。変えるには `hop-ui.assets.url` を設定するか、`hop-ui.assets.remote` でリモート読み込みをオフにして同梱コピーを使います。その他はファミリーのガイドを参照してください：[docs/self-hosting.md](https://github.com/navi-crwn/HEL.ink/blob/main/docs/self-hosting.md)。
+HOP を動かすために、このパッケージを手動でインストールする必要はありません。LinkHop と BioHop はこの公開リポジトリを `composer.json` に記載しているため（バージョンのタグで指定）、`composer install` がトークンなしで取得します。ハブ（[HEL.ink](https://github.com/navi-crwn/HEL.ink)）は `packages/ui` にコピーを持っています。独自ドメインでは 2 点に注意してください。フォント、フローティングタイル、アプリのマークは引き続き `https://hel.ink/hop-assets/` から読み込まれます（Content Security Policy でそのホストを許可してください。許可しないと、ページはシステムフォントで表示され、タイルは出ません）。また、ファミリーのリストは hel.ink のマニフェストから取得されます。変えるには `hop-ui.assets.url` を設定するか、`hop-ui.assets.remote` でリモート読み込みをオフにして同梱コピーを使います。その他はファミリーのガイドを参照してください：[docs/self-hosting.md](https://github.com/navi-crwn/HEL.ink/blob/main/docs/self-hosting.md)。
 
 ## HOP ファミリー
 

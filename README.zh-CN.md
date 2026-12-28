@@ -35,7 +35,7 @@ HOP 家族（[hel.ink](https://hel.ink)）各 Laravel 应用共用的 Blade 组�
     }
 ],
 "require": {
-    "hop/ui": "^0.2.1"
+    "hop/ui": "^0.5.1"
 }
 ```
 
@@ -44,8 +44,6 @@ HOP 家族（[hel.ink](https://hel.ink)）各 Laravel 应用共用的 Blade 组�
 ```bash
 composer update hop/ui
 ```
-
-最新的标签 `v0.2.1` 并不包含这里描述的全部内容。`family-nav`、`account-menu`、`app-switcher`、`language-switcher`、`footer` 和 `Locales` 列表是在它之后加入的。在下一个标签发布之前，请 require `dev-main`（各应用固定在 `main` 的某个提交上）。
 
 `Hop\Ui\UiServiceProvider` 会被自动发现。它在 `hop::` 命名空间下注册视图，并以 `<x-hop::name />` 的形式提供组件。要覆盖视图，请发布它们：
 
@@ -150,7 +148,7 @@ return [
 
 ## 自行托管
 
-运行 HOP 不需要手动安装本包。LinkHop 和 BioHop 在各自的 `composer.json` 中列出了这个公开仓库（固定在 `main` 的某个提交上），因此 `composer install` 无需令牌即可获取它；hub（[HEL.ink](https://github.com/navi-crwn/HEL.ink)）在 `packages/ui` 中带有一份副本。在你自己的域名上，请注意两点：字体、浮动方块和应用标志仍从 `https://hel.ink/hop-assets/` 加载（请在 Content Security Policy 中允许该主机；否则页面会回退到系统字体，也不会显示方块）；家族列表来自 hel.ink 的清单，除非你设置 `hop-ui.assets.url`，或用 `hop-ui.assets.remote` 关闭远程读取以使用附带的副本。其余内容见家族指南：[docs/self-hosting.md](https://github.com/navi-crwn/HEL.ink/blob/main/docs/self-hosting.md)。
+运行 HOP 不需要手动安装本包。LinkHop 和 BioHop 在各自的 `composer.json` 中列出了这个公开仓库（按版本标签），因此 `composer install` 无需令牌即可获取它；hub（[HEL.ink](https://github.com/navi-crwn/HEL.ink)）在 `packages/ui` 中带有一份副本。在你自己的域名上，请注意两点：字体、浮动方块和应用标志仍从 `https://hel.ink/hop-assets/` 加载（请在 Content Security Policy 中允许该主机；否则页面会回退到系统字体，也不会显示方块）；家族列表来自 hel.ink 的清单，除非你设置 `hop-ui.assets.url`，或用 `hop-ui.assets.remote` 关闭远程读取以使用附带的副本。其余内容见家族指南：[docs/self-hosting.md](https://github.com/navi-crwn/HEL.ink/blob/main/docs/self-hosting.md)。
 
 ## HOP 家族
 

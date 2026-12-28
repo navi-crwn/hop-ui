@@ -35,7 +35,7 @@ Das Paket ist nicht auf Packagist. Füge das Repository zur `composer.json` der 
     }
 ],
 "require": {
-    "hop/ui": "^0.2.1"
+    "hop/ui": "^0.5.1"
 }
 ```
 
@@ -44,8 +44,6 @@ Führe dann aus:
 ```bash
 composer update hop/ui
 ```
-
-Das neueste Tag, `v0.2.1`, enthält nicht alles, was hier beschrieben ist. `family-nav`, `account-menu`, `app-switcher`, `language-switcher`, `footer` und die Liste `Locales` kamen erst danach hinzu. Bis zum nächsten Tag verlangst du `dev-main` (die Apps pinnen einen Commit von `main`).
 
 `Hop\Ui\UiServiceProvider` wird automatisch erkannt. Er registriert die Views unter dem Namespace `hop::` und stellt die Komponenten als `<x-hop::name />` bereit. Um die Views zu überschreiben, veröffentliche sie:
 
@@ -150,7 +148,7 @@ Siehe [CHANGELOG.md](CHANGELOG.md).
 
 ## Selbst hosten
 
-Um HOP zu betreiben, installierst du dieses Paket nicht von Hand. LinkHop und BioHop führen dieses öffentliche Repository in ihrer `composer.json` (gepinnt auf einen Commit von `main`), daher holt `composer install` es ohne Token, und der Hub ([HEL.ink](https://github.com/navi-crwn/HEL.ink)) enthält eine Kopie in `packages/ui`. Auf deiner eigenen Domain beachte zwei Dinge: Die Schriften, schwebenden Kacheln und App-Zeichen laden weiterhin von `https://hel.ink/hop-assets/` (erlaube diesen Host in deiner Content Security Policy; ohne ihn fallen die Seiten auf Systemschriften zurück und zeigen keine Kacheln), und die Familienliste kommt aus dem Manifest von hel.ink, außer du setzt `hop-ui.assets.url` oder schaltest das entfernte Lesen mit `hop-ui.assets.remote` ab, um die mitgelieferte Kopie zu nutzen. Den Rest behandelt die Anleitung der Familie: [docs/self-hosting.md](https://github.com/navi-crwn/HEL.ink/blob/main/docs/self-hosting.md).
+Um HOP zu betreiben, installierst du dieses Paket nicht von Hand. LinkHop und BioHop führen dieses öffentliche Repository in ihrer `composer.json` (über das Versions-Tag), daher holt `composer install` es ohne Token, und der Hub ([HEL.ink](https://github.com/navi-crwn/HEL.ink)) enthält eine Kopie in `packages/ui`. Auf deiner eigenen Domain beachte zwei Dinge: Die Schriften, schwebenden Kacheln und App-Zeichen laden weiterhin von `https://hel.ink/hop-assets/` (erlaube diesen Host in deiner Content Security Policy; ohne ihn fallen die Seiten auf Systemschriften zurück und zeigen keine Kacheln), und die Familienliste kommt aus dem Manifest von hel.ink, außer du setzt `hop-ui.assets.url` oder schaltest das entfernte Lesen mit `hop-ui.assets.remote` ab, um die mitgelieferte Kopie zu nutzen. Den Rest behandelt die Anleitung der Familie: [docs/self-hosting.md](https://github.com/navi-crwn/HEL.ink/blob/main/docs/self-hosting.md).
 
 ## HOP-Familie
 

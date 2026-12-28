@@ -4,6 +4,10 @@ All notable changes to `hop/ui` are listed here. The format follows [Keep a Chan
 
 ## [Unreleased]
 
+### Changed
+
+- README (and its 8 translations): install version 0.5.1. The text still told you to use `dev-main`.
+
 ## [0.5.1] - 2026-12-27
 
 Backwards compatible: nothing changes unless an app sets the new option.
